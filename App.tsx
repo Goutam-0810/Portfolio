@@ -4,13 +4,18 @@ import Hero from './components/Hero';
 import Projects from './components/Projects';
 import Skills from './components/Skills';
 import Education from './components/Education';
-import Certificates from './components/Certificates';
+import Experience from './components/Experience';
+import Resume from './components/Resume';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ThemeSwitcher from './components/ThemeSwitcher';
 import Cursor from './components/Cursor';
 
 function App() {
+  if (new URLSearchParams(window.location.search).get('view') === 'resume') {
+    return <Resume />;
+  }
+
   return (
     <div className="relative isolate bg-background text-text-primary font-sans leading-relaxed selection:bg-primary/50 selection:text-white">
       <Cursor />
@@ -21,10 +26,10 @@ function App() {
       <Header />
       <main className="container mx-auto px-6 md:px-12">
         <Hero />
+        <Experience />
         <Projects />
         <Skills />
         <Education />
-        <Certificates />
         <Contact />
       </main>
       <Footer />

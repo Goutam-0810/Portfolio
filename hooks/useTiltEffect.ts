@@ -2,7 +2,7 @@ import { useRef, useEffect, useState } from 'react';
 
 // FIX: Added an explicit return type to ensure TypeScript infers a tuple,
 // not an array of a union type, which resolves type errors in consuming components.
-export const useTiltEffect = <T extends HTMLElement>(): [React.RefObject<T>, React.CSSProperties] => {
+export const useTiltEffect = <T extends HTMLElement>(): [React.RefObject<T | null>, React.CSSProperties] => {
   const ref = useRef<T>(null);
   const [style, setStyle] = useState<React.CSSProperties>({});
 

@@ -1,7 +1,7 @@
 
 import { useState, useEffect, useRef, RefObject } from 'react';
 
-export const useScrollAnimation = <T extends HTMLElement,>(): [RefObject<T>, boolean] => {
+export const useScrollAnimation = <T extends HTMLElement,>(): [RefObject<T | null>, boolean] => {
   const [isVisible, setIsVisible] = useState(false);
   const elementRef = useRef<T>(null);
 

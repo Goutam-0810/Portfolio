@@ -1,42 +1,32 @@
 // types.ts
 export interface Project {
   title: string;
-  description: string;
+  subtitle?: string;
   githubUrl: string;
-  liveUrl: string;
   stack: string[];
-  imageUrl: string;
-  challenges: string;
-  solution: string;
-  learnings: string[];
-}
-
-export interface Skill {
-  name: string;
-  level: number;
+  highlights: string[];
 }
 
 export interface SkillCategory {
   title: string;
-  skills: Skill[];
+  skills: string[];
 }
 
 export interface EducationInfo {
   university: string;
   location: string;
   degree: string;
-  major: string;
   dates: string;
-  grade?: string;
-  coursework: string[];
+  cgpa: string;
 }
 
-export interface Certificate {
-  name: string;
-  organization: string;
-  date: string;
-  credentialUrl: string;
-  imageUrl: string;
+export interface ExperienceInfo {
+  company: string;
+  role: string;
+  dates: string;
+  location: string;
+  stack: string[];
+  highlights: string[];
 }
 
 export interface ThemeColors {

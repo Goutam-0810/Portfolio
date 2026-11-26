@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { PERSONAL_INFO } from '../constants';
 import { ArrowUpIcon, MenuIcon, CloseIcon } from './icons';
 
 const Header: React.FC = () => {
@@ -50,10 +49,10 @@ const Header: React.FC = () => {
 
   const navLinks = [
     { href: '#home', label: 'Home' },
+    { href: '#experience', label: 'Experience' },
     { href: '#projects', label: 'Projects' },
     { href: '#skills', label: 'Skills' },
     { href: '#education', label: 'Education' },
-    { href: '#certificates', label: 'Certificates' },
     { href: '#contact', label: 'Contact' },
   ];
 
@@ -95,7 +94,7 @@ const Header: React.FC = () => {
               </a>
             ))}
              <a
-              href="/resume.pdf" // Placeholder for resume file
+              href="?view=resume"
               target="_blank"
               rel="noopener noreferrer"
               className="relative inline-block p-[2px] rounded-lg ml-4 group"
@@ -105,7 +104,7 @@ const Header: React.FC = () => {
                 style={{ backgroundSize: '200%' }}
               ></div>
               <div className="relative bg-background rounded-md px-5 py-2 text-text-primary group-hover:bg-transparent transition-all duration-300">
-                Resume
+                Résumé
               </div>
             </a>
           </nav>
@@ -113,6 +112,8 @@ const Header: React.FC = () => {
             className="md:hidden text-text-primary z-50"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label="Toggle menu"
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-navigation"
           >
             {isMenuOpen ? <CloseIcon className="w-7 h-7" /> : <MenuIcon className="w-7 h-7" />}
           </button>
@@ -121,11 +122,13 @@ const Header: React.FC = () => {
 
       {/* Mobile Menu Overlay */}
       <div
+        id="mobile-navigation"
+        inert={!isMenuOpen}
         className={`fixed inset-0 z-40 bg-background/95 backdrop-blur-md transition-opacity duration-300 ease-in-out md:hidden ${
           isMenuOpen ? 'opacity-100' : 'opacity-0 pointer-events-none'
         }`}
       >
-        <nav className="flex flex-col items-center justify-center h-full space-y-8">
+        <nav className="flex flex-col items-center gap-5 h-full overflow-y-auto pt-24 pb-8">
           {navLinks.map((link) => (
             <a
               key={link.href}
@@ -136,6 +139,9 @@ const Header: React.FC = () => {
               {link.label}
             </a>
           ))}
+          <a href="?view=resume" onClick={() => setIsMenuOpen(false)} className="text-4xl text-text-primary hover:text-primary">
+            Résumé
+          </a>
         </nav>
       </div>
 

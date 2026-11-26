@@ -81,3 +81,113 @@ body, a, button, [role="button"], input, select, textarea {
 ::-webkit-scrollbar-thumb:hover {
   background: rgb(var(--color-primary));
 }
+
+.resume {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  color: #18181b;
+  font: 1rem/1.45 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.resume h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.resume h2 {
+  margin: 0.8em 0 0.3em;
+  border-bottom: 1px solid #52525b;
+  font-size: 1.2em;
+  font-weight: 700;
+}
+
+.resume h3 {
+  font-weight: 700;
+}
+
+.resume a {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+.resume-header {
+  text-align: center;
+}
+
+.resume-header address,
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25em 0.85em;
+  margin-top: 0.4em;
+  font-style: normal;
+}
+
+.resume-actions {
+  justify-content: space-between;
+  margin: 0 0 1.25rem;
+}
+
+.resume-actions button {
+  border: 1px solid #0056b3;
+  border-radius: 0.35rem;
+  padding: 0.35rem 0.65rem;
+  color: #0056b3;
+  cursor: pointer;
+}
+
+.resume ul {
+  padding-inline-start: 1.3em;
+  list-style: disc;
+}
+
+.resume article + article {
+  margin-top: 0.45em;
+}
+
+.resume-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.15em 0.85em;
+}
+
+.resume-row > :last-child {
+  flex-shrink: 0;
+}
+
+@media screen and (max-width: 34rem) {
+  .resume-row {
+    flex-wrap: wrap;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 12.7mm;
+}
+
+@media print {
+  .resume {
+    max-width: none;
+    padding: 0;
+    font: 10pt/1.25 "Times New Roman", serif;
+  }
+
+  .resume h1 {
+    font-size: 18pt;
+  }
+
+  .resume article {
+    break-inside: avoid;
+  }
+
+  .resume-actions {
+    display: none;
+  }
+}

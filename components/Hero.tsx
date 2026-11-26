@@ -31,9 +31,10 @@ const Hero: React.FC = () => {
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-semibold text-text-primary mb-6">{PERSONAL_INFO.title}</h2>
         <p className="max-w-3xl mx-auto text-lg sm:text-xl text-text-secondary mb-8">{PERSONAL_INFO.bio}</p>
         
-        {/* Core Specialization Pills */}
+        <p className="text-base text-text-secondary mb-6">{PERSONAL_INFO.location}</p>
+
         <div className="flex flex-wrap justify-center items-center gap-3 mb-10 max-w-2xl mx-auto animate-fade-in-up">
-          {['⚡ Scalable APIs', '☁️ Systems Architecture', '🎨 Interactive Web Apps', '🗄️ Database Design'].map((tag) => (
+          {['AWS', 'Kubernetes', 'Terraform', 'CI/CD', 'Observability'].map((tag) => (
             <span 
               key={tag}
               className="bg-primary/10 text-primary border border-primary/20 text-sm md:text-base font-semibold px-4 py-2 rounded-full backdrop-blur-md hover:border-primary/50 transition-all duration-300 transform hover:scale-105"
