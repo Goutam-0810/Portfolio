@@ -2,8 +2,8 @@ import type { EducationInfo, ExperienceInfo, Project, SkillCategory } from "./ty
 
 export const PERSONAL_INFO = {
   name: "Goutam Singh",
-  title: "DevOps & Cloud Engineering",
-  bio: "I build and deploy cloud applications with AWS, Docker, and Kubernetes. My projects focus on self-service infrastructure, automated deployments, and observability.",
+  title: "DevOps & Cloud Engineer | Platform Engineering",
+  bio: "I focus on building reliable cloud infrastructure, automating delivery pipelines, and operating containerized workloads. My work spans AWS, Kubernetes, Terraform, CI/CD, and observability, with Java backend development as an additional skill.",
   email: "goutamrajput555@gmail.com",
   phone: "+91 8708481317",
   phoneHref: "tel:+918708481317",
@@ -25,12 +25,12 @@ export const SKILLS: SkillCategory[] = [
   { title: "CI/CD & GitOps", skills: ["GitHub Actions", "Argo CD", "Git", "GitHub"] },
   {
     title: "Monitoring & Observability",
-    skills: ["Grafana", "Prometheus", "Loki", "Tempo", "OpenTelemetry"],
+    skills: ["Grafana", "Prometheus", "Loki", "Tempo", "OpenTelemetry", "Alertmanager"],
   },
   { title: "Platform Engineering", skills: ["Backstage", "Internal Developer Platforms"] },
   { title: "Operating Systems & Scripting", skills: ["Linux", "Ubuntu", "Bash"] },
   { title: "Networking", skills: ["TCP/IP", "DNS", "Ports", "Subnets"] },
-  { title: "Programming", skills: ["Java", "JavaScript", "C", "C++"] },
+  { title: "Programming & Languages", skills: ["Python", "Java", "JavaScript", "C", "C++"] },
   { title: "Databases", skills: ["MySQL", "PostgreSQL", "MongoDB"] },
 ];
 
@@ -53,35 +53,37 @@ export const EXPERIENCE: ExperienceInfo = {
 export const PROJECTS: Project[] = [
   {
     title: "Internal Developer Platform (IDP)",
+    subtitle: "Self-service infrastructure and Kubernetes platform",
     githubUrl: "https://github.com/Goutam-0810/internal-developer-platform",
     stack: ["AWS", "Kubernetes", "Terraform", "Docker", "GitHub Actions", "Argo CD", "Helm", "Backstage"],
     highlights: [
-      "Built a self-service developer platform that automates infrastructure provisioning and application deployment.",
-      "Developed reusable Terraform modules for standardized and reproducible AWS infrastructure.",
-      "Automated CI/CD pipelines with GitHub Actions and implemented GitOps deployments with Argo CD.",
-      "Configured Kubernetes workloads with Helm and integrated Backstage for the service catalog and self-service workflows.",
+      "Building a self-service developer platform to standardize infrastructure provisioning and application delivery.",
+      "Using reusable Terraform modules to provision consistent AWS infrastructure.",
+      "Automating CI/CD with GitHub Actions and GitOps-based deployments with Argo CD.",
+      "Managing Kubernetes workloads with Helm and using Backstage as the developer portal and service catalog.",
     ],
   },
   {
     title: "Distributed Observability Platform",
+    subtitle: "Metrics, logs, traces, and alerting in one stack",
     githubUrl: "https://github.com/Goutam-0810/distributed-observability-platform",
-    stack: ["Grafana", "Prometheus", "Loki", "Tempo", "OpenTelemetry", "Docker"],
+    stack: ["Prometheus", "Grafana", "Loki", "Tempo", "OpenTelemetry", "Docker", "Alertmanager"],
     highlights: [
-      "Built a centralized observability platform for application logs, metrics, and distributed traces.",
-      "Integrated Prometheus for metrics, Loki for log aggregation, and Tempo for distributed tracing.",
-      "Instrumented distributed applications with OpenTelemetry for end-to-end visibility.",
-      "Configured Grafana dashboards and automated alerts for API latency, error rates, service availability, and resource utilization.",
+      "Building a centralized observability stack for application metrics, logs, and distributed traces.",
+      "Collecting metrics with Prometheus, aggregating logs with Loki, and tracing requests with Tempo.",
+      "Instrumenting services with OpenTelemetry to improve end-to-end visibility.",
+      "Creating Grafana dashboards and alerting around latency, errors, availability, and resource usage.",
     ],
   },
   {
     title: "PeerLink",
-    subtitle: "Automated Cloud File Sharing Platform",
+    subtitle: "Containerized cloud file-sharing application",
     githubUrl: "https://github.com/Goutam-0810/PeerLink-main",
-    stack: ["AWS", "Amazon ECR", "Docker", "GitHub Actions", "Java", "React", "Next.js"],
+    stack: ["AWS", "Amazon ECR", "Docker", "GitHub Actions", "Linux", "Java", "Next.js"],
     highlights: [
-      "Built a secure, temporary file-sharing application with unique invite codes and no permanent cloud storage.",
-      "Developed the backend with Java sockets and the frontend with React and Next.js.",
-      "Containerized the application with Docker, published images to Amazon ECR, and automated AWS deployments with GitHub Actions.",
+      "Developed a temporary peer-to-peer file-sharing application using unique invite codes.",
+      "Containerized the application with Docker and published images to Amazon ECR.",
+      "Automated build and deployment workflows using GitHub Actions, with Java backend development supporting the application.",
     ],
   },
 ];
