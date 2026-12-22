@@ -86,6 +86,20 @@ export const PROJECTS: Project[] = [
       "Automated build and deployment workflows using GitHub Actions, with Java backend development supporting the application.",
     ],
   },
+  {
+    title: "Digital Banking System – Microservices",
+    subtitle: "Event-driven banking backend with account, transaction, payment, and fraud workflows",
+    githubUrl: "https://github.com/Goutam-0810/Banking-System-Checking",
+    stack: ["Java 17", "Spring Boot", "Spring Cloud Gateway", "Apache Kafka", "Redis", "MySQL", "Docker", "Docker Compose", "Maven", "Razorpay"],
+    highlights: [
+      "Designed a backend-only banking system as six independent Spring Boot services, separating account, transaction, payment, fraud detection, notification, and API gateway responsibilities.",
+      "Implemented account creation and balance operations, money-transfer workflows, OTP verification, and compensating refunds.",
+      "Used Kafka events to coordinate asynchronous transaction, fraud-check, and notification workflows, with Redis supporting rate limiting, fraud signals, and short-lived OTP storage.",
+      "Persisted account, transaction, and payment data in MySQL and containerized the services and supporting infrastructure with Docker Compose.",
+      "Integrated Razorpay order creation and webhook handling; valid test credentials are required for payment operations.",
+      "Built as a local learning/demo project: notifications are written to application logs, and additional security and production-readiness work is still required.",
+    ],
+  },
 ];
 
 export const EDUCATION: EducationInfo = {
